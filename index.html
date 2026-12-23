@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Юридическая помощь людям и бизнесу · По существу</title>
+<meta name="description" content="Семейные, наследственные, трудовые и жилищные дела, долги и договоры для бизнеса. Выберите ситуацию и узнайте, какие документы взять на консультацию юриста.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%231b3a9c'/%3E%3Cpath d='M8 17l6 6L25 8' stroke='%23fff' stroke-width='3.500' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preload" href="assets/fonts/wixmadefordisplay-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/golostext-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="vibe.css">
+<style>
+@font-face{font-family:"Golos Text";font-weight:400 600;font-display:swap;src:url("assets/fonts/golostext-cyrillic.woff2") format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:"Golos Text";font-weight:400 600;font-display:swap;src:url("assets/fonts/golostext-latin.woff2") format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2212}
+@font-face{font-family:"Wix Madefor Display";font-weight:400 800;font-display:swap;src:url("assets/fonts/wixmadefordisplay-cyrillic.woff2") format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:"Wix Madefor Display";font-weight:400 800;font-display:swap;src:url("assets/fonts/wixmadefordisplay-latin.woff2") format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2212}
+
+html{scroll-behavior:smooth;scroll-padding-top:1.5rem}
+html,body{background:#edf0f3}
+body{margin:0}
+.v-page{
+  --v-canvas:#edf0f3;--v-surface:#fdfefe;--v-ink:#151b2e;--v-ink-soft:#4d566c;
+  --v-accent:#1b3a9c;--v-accent-ink:#f5f7ff;--v-shadow-color:16 26 70;
+  --v-radius:4px;
+  --v-font-display:"Wix Madefor Display","Segoe UI",sans-serif;--v-font-text:"Golos Text","Segoe UI",system-ui,sans-serif;
+  --v-display-weight:700;--v-track-tight:-.022em;
+  --v-hair:rgb(21 27 46/.14);--v-hair-strong:rgb(21 27 46/.34);
+}
+.v-page .v-display{word-spacing:.04em}
+.v-page button.v-btn{font-weight:600;background:var(--v-accent);color:var(--v-accent-ink)}
+.v-page .v-btn{font-size:var(--v-t-base);border-radius:var(--v-radius)}
+.v-page h2{font-size:clamp(1.9rem,1.4rem + 2vw,3.1rem);line-height:1.05}
+.v-page h3{font-family:var(--v-font-display);font-weight:700;line-height:1.25}
+.blue{--v-ink:#f5f7ff;--v-ink-soft:#c9d3f7;--v-accent:#fdfefe;--v-accent-ink:#1b3a9c;--v-hair:#4560b5;--v-hair-strong:#8c9fdd;background:#1b3a9c;color:var(--v-ink)}
+.v-page :focus-visible{outline:3px solid currentColor;outline-offset:3px}
+
+/* шапка и первый экран */
+.top{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-block:1.25rem}
+.logo{display:inline-flex;align-items:center;gap:.65rem;text-decoration:none;font-family:var(--v-font-display);font-weight:700;font-size:1.3rem;letter-spacing:-.01em;white-space:nowrap}
+.logo svg{width:2rem;height:2rem;flex:none}
+.top nav{display:flex;gap:1.75rem;font-size:var(--v-t-sm)}
+.top nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:underline;text-decoration-color:var(--v-hair-strong);text-underline-offset:.25em}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:clamp(2rem,5vw,5rem);align-items:center;min-height:calc(100svh - 5.5rem);padding-block:1rem 4rem}
+.hero__copy{display:flex;flex-direction:column;align-items:flex-start;gap:1.5rem}
+.hero h1{font-size:clamp(2.2rem,1.4rem + 2.5vw,3.7rem);line-height:1.02}
+.hero .v-lede{color:var(--v-ink-soft)}
+
+/* лист с описью */
+.sheet{--v-ink:#151b2e;--v-ink-soft:#4d566c;--v-accent:#1b3a9c;--v-hair:rgb(21 27 46/.14);--v-hair-strong:rgb(21 27 46/.34);color:var(--v-ink);background:#fdfefe;border-radius:var(--v-radius);box-shadow:0 30px 60px -24px rgb(6 14 56/.6);padding:clamp(1.25rem,2.4vw,2.25rem)}
+.sheet fieldset{border:0;margin:0;padding:0;min-width:0}
+.sheet legend{padding:0;font-weight:600;font-size:var(--v-t-sm);margin-bottom:.75rem}
+.pick{display:flex;flex-wrap:wrap;gap:.5rem}
+.pick label{position:relative;cursor:pointer}
+.pick input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.pick span{display:flex;align-items:center;min-height:44px;padding:0 .9rem;border:1px solid var(--v-hair-strong);border-radius:var(--v-radius);font-size:var(--v-t-sm);transition:background-color .15s ease-out,color .15s ease-out}
+.pick input:checked+span{background:var(--v-accent);border-color:var(--v-accent);color:#f5f7ff}
+.pick input:focus-visible+span{outline:3px solid var(--v-accent);outline-offset:2px}
+.list__head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:.25rem 1rem;margin-top:1.6rem;padding-bottom:.7rem;border-bottom:2px solid var(--v-ink)}
+.list__head h2{font-size:clamp(1.15rem,1rem + .5vw,1.4rem);line-height:1.25;letter-spacing:-.01em;font-family:var(--v-font-display);font-weight:700}
+.list__head output{font-size:var(--v-t-sm);color:var(--v-ink-soft)}
+.docs{list-style:none;margin:0;padding:0}
+.docs li{border-bottom:1px solid var(--v-hair)}
+.docs label{display:grid;grid-template-columns:1.5rem 1fr;gap:.85rem;align-items:center;min-height:46px;padding-block:.35rem;cursor:pointer;line-height:1.35}
+.docs input{appearance:none;-webkit-appearance:none;width:1.35rem;height:1.35rem;margin:0;border:1px solid var(--v-ink-soft);border-radius:2px;position:relative;cursor:pointer}
+.docs input::after{content:"";position:absolute;left:-.1rem;top:-.55rem;width:2rem;height:1.9rem;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 38'%3E%3Cpath d='M5 21c3 3 5 7 8 12C18 20 25 11 37 4' stroke='%231b3a9c' stroke-width='4' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat;clip-path:inset(0 100% 0 0);transition:clip-path .28s ease-out}
+.docs input:checked::after{clip-path:inset(0 0 0 0)}
+.v-page .term{margin-top:1.1rem;min-height:3.2em;font-size:var(--v-t-sm);line-height:1.55;color:var(--v-ink-soft)}
+.term b{color:var(--v-ink);font-weight:600}
+
+/* услуги */
+.serv{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:3rem clamp(2.5rem,7vw,7rem);margin-top:clamp(2rem,4vw,3.5rem);align-items:start}
+.serv h3{font-size:var(--v-t-lg);padding-bottom:.9rem;border-bottom:2px solid var(--v-ink)}
+.serv dl{margin:0}
+.serv dl>div{padding-block:1.05rem;border-bottom:1px solid var(--v-hair)}
+.serv dt{font-weight:600;font-size:1.1rem;line-height:1.35}
+.serv dd{margin:.2rem 0 0;color:var(--v-ink-soft)}
+.serv__a dl>div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:.25rem 2rem;align-items:baseline}
+.serv__a dd{margin:0}
+
+/* итог консультации */
+.get{background:var(--v-surface)}
+.get__grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:2rem clamp(2rem,6vw,6rem);align-items:start}
+.v-page .get__grid>div>p{margin-top:1.25rem;color:var(--v-ink-soft);max-width:36ch}
+.get ul{list-style:none;margin:0;padding:0;display:grid;gap:1.6rem}
+.get li{font-family:var(--v-font-display);font-weight:600;font-size:clamp(1.25rem,1.05rem + .9vw,1.8rem);line-height:1.28;letter-spacing:-.012em;display:grid;grid-template-columns:2.2rem 1fr;gap:.9rem}
+.get li svg{width:2.2rem;height:2.1rem;margin-top:-.05em}
+
+/* порядок */
+table{width:100%;border-collapse:collapse;margin-top:clamp(2rem,4vw,3.5rem);text-align:left}
+thead th{font-weight:400;font-size:var(--v-t-sm);color:var(--v-ink-soft);padding:0 2rem .75rem 0}
+tbody tr{border-top:1px solid var(--v-hair-strong)}
+tbody th,tbody td{padding:1.4rem 2rem 1.4rem 0;vertical-align:top}
+tbody th{font-family:var(--v-font-display);font-weight:700;font-size:var(--v-t-lg);line-height:1.25;width:27%}
+tbody td{width:36%}
+tbody td:last-child{color:var(--v-ink-soft);padding-right:0}
+
+/* вопросы */
+.faq{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:2rem clamp(2rem,6vw,6rem);align-items:start}
+.faqs{background:var(--v-surface)}
+.faq details{border-top:1px solid var(--v-hair-strong)}
+.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:1.5rem;padding-block:1.15rem;font-weight:600;font-size:var(--v-t-lg);line-height:1.3}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-weight:400;color:var(--v-accent);line-height:1.1}
+.faq details[open] summary::after{content:"–"}
+.faq details p{padding-bottom:1.4rem;color:var(--v-ink-soft);max-width:56ch}
+
+/* заявка */
+.ask.v-section{padding-bottom:2rem}
+.ask__grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(2.5rem,6vw,6rem);align-items:start}
+.ask__side{display:flex;flex-direction:column;align-items:flex-start;gap:1.25rem}
+.ask__side p{color:var(--v-ink-soft);max-width:38ch}
+form{display:grid;gap:1.25rem}
+.f label{display:block;margin-bottom:.45rem;font-weight:600;font-size:var(--v-t-sm)}
+.f input,.f textarea,.f select{box-sizing:border-box;width:100%;font:inherit;font-size:1rem;color:#151b2e;background:#fdfefe;border:1px solid #fdfefe;border-radius:var(--v-radius);padding:.8rem 1rem;min-height:50px}
+.f textarea{min-height:7.5rem;resize:vertical;line-height:1.5;display:block}
+.f ::placeholder{color:#5d667c;opacity:1}
+.f small{display:block;margin-top:.45rem;font-size:var(--v-t-sm);color:var(--v-ink-soft)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem}
+.ok{display:flex;gap:.75rem;align-items:flex-start;font-size:var(--v-t-sm);color:var(--v-ink-soft)}
+.ok input{width:1.25rem;height:1.25rem;margin:.1rem 0 0;flex:none;accent-color:#fdfefe}
+form .v-btn{justify-self:start}
+.msg{min-height:1.6em}
+.foot{border-top:1px solid var(--v-hair);margin-top:var(--v-section);padding-top:1.5rem;display:flex;flex-wrap:wrap;gap:.5rem 2rem;justify-content:space-between;font-size:var(--v-t-sm);color:var(--v-ink-soft)}
+
+@media (max-width:980px){
+  .hero{grid-template-columns:minmax(0,1fr);min-height:0;gap:2.25rem;padding-block:1rem 3.5rem}
+}
+@media (max-width:860px){
+  .top nav{display:none}
+  .hero__copy{gap:1.15rem}
+  .serv,.get__grid,.faq,.ask__grid{grid-template-columns:minmax(0,1fr)}
+  table,tbody,tr,tbody th,tbody td{display:block;width:auto}
+  thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  tbody tr{padding-block:1.25rem}
+  tbody th,tbody td{padding:0 0 .5rem}
+  tbody td:last-child::before{content:"От вас: ";color:var(--v-ink);font-weight:600}
+}
+@media (max-width:480px){
+  .two,.serv__a dl>div{grid-template-columns:minmax(0,1fr)}
+  .pick span{padding:0 .7rem}
+  .hero__copy .v-btn,form .v-btn{width:100%;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.docs input::after{transition:none}}
+</style>
+</head>
+<body>
+<div class="v-page">
+
+<div class="blue" id="top">
+<header class="v-wrap top">
+  <a class="logo" href="#top" aria-label="По существу, в начало">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="4" fill="#fdfefe"/><path d="M8 17l6 6L25 8" stroke="#1b3a9c" stroke-width="3.500" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    По существу
+  </a>
+  <nav aria-label="Разделы"><a href="#uslugi">Услуги</a><a href="#poryadok">Как работаем</a><a href="#voprosy">Вопросы</a></nav>
+</header>
+<section class="v-wrap hero">
+  <div class="hero__copy">
+    <h1 class="v-display">Юридическая помощь людям и&nbsp;бизнесу с&nbsp;понятным планом</h1>
+    <p class="v-lede">Выберите свою ситуацию и посмотрите, какие документы взять на консультацию.</p>
+    <a class="v-btn" href="#zayavka">Записаться на консультацию</a>
+  </div>
+  <div class="sheet">
+    <fieldset><legend>Что у вас случилось?</legend><div class="pick" id="pick"></div></fieldset>
+    <div class="list__head"><h2>Что взять с собой</h2><output id="cnt"></output></div>
+    <ul class="docs" id="docs"></ul>
+    <p class="term" id="term" aria-live="polite"></p>
+  </div>
+</section>
+</div>
+
+<main>
+<section class="v-section" id="uslugi" data-v-act="flow">
+  <div class="v-wrap">
+    <h2 class="v-display">С чем помогаем</h2>
+    <div class="serv">
+      <div class="serv__a"><h3>Людям</h3>
+        <dl>
+          <div><dt>Семейные споры</dt><dd>Развод, раздел имущества, алименты, порядок общения с детьми</dd></div>
+          <div><dt>Наследство</dt><dd>Вступление, споры между наследниками, пропущенный срок</dd></div>
+          <div><dt>Жильё и недвижимость</dt><dd>Проверка квартиры перед покупкой, споры с застройщиком и соседями</dd></div>
+          <div><dt>Долги</dt><dd>Взыскание по расписке и договору, отмена судебного приказа</dd></div>
+          <div><dt>Работа</dt><dd>Незаконное увольнение, невыплата зарплаты</dd></div>
+          <div><dt>Защита потребителей</dt><dd>Возврат денег за товар или услугу</dd></div>
+        </dl></div>
+      <div><h3>Бизнесу</h3>
+        <dl>
+          <div><dt>Договоры</dt><dd>Составим новый или проверим тот, что прислали вам</dd></div>
+          <div><dt>Споры в арбитраже</dt><dd>От претензии до исполнения решения</dd></div>
+          <div><dt>Долги контрагентов</dt><dd>Переговоры, претензия, суд</dd></div>
+          <div><dt>Проверка партнёра</dt><dd>До того как вы подпишете договор</dd></div>
+        </dl></div>
+    </div>
+  </div>
+</section>
+
+<section class="v-section get" data-v-act="flow">
+  <div class="v-wrap get__grid">
+    <div><h2 class="v-display">После консультации у вас будет план</h2><p>Простыми словами, чтобы вы могли решить сами: идти дальше с нами, самостоятельно или не идти вовсе.</p></div>
+    <ul id="plan">
+      <li>Какие есть варианты и чем рискует каждый</li>
+      <li>Какие сроки нельзя пропустить</li>
+      <li>Каких документов не хватает и где их взять</li>
+      <li>Сколько стоит наша работа и какие будут пошлины</li>
+    </ul>
+  </div>
+</section>
+
+<section class="v-section" id="poryadok" data-v-act="flow">
+  <div class="v-wrap">
+    <h2 class="v-display">Как идёт работа</h2>
+    <table>
+      <thead><tr><th scope="col">Этап</th><th scope="col">Что делаем мы</th><th scope="col">Что нужно от вас</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Консультация</th><td>Изучаем документы, отвечаем на вопросы, составляем план</td><td>Рассказать, как было, даже если что-то говорит не в вашу пользу</td></tr>
+        <tr><th scope="row">Договор</th><td>Записываем, что именно делаем, в какой срок и за какую сумму</td><td>Прочитать и спросить обо всём, что непонятно</td></tr>
+        <tr><th scope="row">Работа по делу</th><td>Готовим документы, ведём переговоры, представляем вас в суде</td><td>Доверенность и ответы на наши вопросы</td></tr>
+        <tr><th scope="row">Результат</th><td>Передаём решение и объясняем, как его исполнить</td><td>Сохранить документы: они могут понадобиться</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="v-section faqs" id="voprosy" data-v-act="flow">
+  <div class="v-wrap faq">
+    <h2 class="v-display">Частые вопросы</h2>
+    <div>
+      <details open><summary>Вы гарантируете, что я выиграю суд?</summary><p>Нет. Решение принимает суд, и честно обещать победу не может никто. Мы скажем, какие у дела сильные и слабые места, до того как вы заключите договор.</p></details>
+      <details><summary>Сколько стоят услуги юриста?</summary><p>Зависит от дела: проверить договор и вести спор в суде – разный объём работы. Точную сумму назовём после консультации и запишем в договор.</p></details>
+      <details><summary>Можно ли получить консультацию онлайн?</summary><p>Да, по телефону или по видеосвязи. Документы можно прислать заранее, фото с телефона подойдут.</p></details>
+      <details><summary>Что, если документов почти нет?</summary><p>Приходите с тем, что есть. Часть бумаг можно запросить или восстановить, на консультации подскажем, как это сделать.</p></details>
+    </div>
+  </div>
+</section>
+</main>
+
+<section class="v-section blue ask" id="zayavka" data-v-act="flow">
+  <div class="v-wrap">
+    <div class="ask__grid">
+      <div class="ask__side">
+        <h2 class="v-display">Расскажите, что случилось</h2>
+        <p>Хватит пары предложений. Мы свяжемся с вами и договоримся о времени.</p>
+        <p>Паспортные данные и номера счетов в форме не указывайте.</p>
+      </div>
+      <form id="form">
+        <div class="f"><label for="s">Ситуация</label><select id="s" name="situation"></select><small id="ready"></small></div>
+        <div class="f"><label for="t">Коротко о деле</label><textarea id="t" name="text" required></textarea></div>
+        <div class="two">
+          <div class="f"><label for="n">Как к вам обращаться</label><input id="n" name="name" required autocomplete="name"></div>
+          <div class="f"><label for="c">Телефон или почта</label><input id="c" name="contact" required></div>
+        </div>
+        <label class="ok"><input type="checkbox" required><span>Согласен на обработку персональных данных</span></label>
+        <button class="v-btn" type="submit">Записаться на консультацию</button>
+        <p class="msg" id="msg" role="status"></p>
+      </form>
+    </div>
+    <footer class="foot"><span>По существу, юридические услуги</span><span>Демо-версия: название, услуги и условия заменим на ваши</span></footer>
+  </div>
+</section>
+</div>
+
+<script src="vibe.js"></script>
+<script>
+Vibe.mount(document.querySelector('.v-page'));
+(function(){
+  // списки и сроки перед запуском должен проверить юрист заказчика
+  var S=[
+    {n:'Развод',t:'Срок давности по разделу имущества – три года. Считать его начинают не всегда со дня развода.',d:['Свидетельство о браке','Свидетельства о рождении детей','Документы на жильё, машину и вклады','Кредитные договоры','Брачный договор, если он есть']},
+    {n:'Наследство',t:'Принять наследство обычно нужно за шесть месяцев со дня смерти. Если срок прошёл, его иногда можно восстановить.',d:['Свидетельство о смерти','Документы о родстве','Завещание, если оно есть','Документы на имущество','Письма от нотариуса']},
+    {n:'Увольнение',t:'Оспорить увольнение можно в течение месяца. Не откладывайте консультацию.',d:['Трудовой договор','Приказ об увольнении','Сведения о трудовой деятельности','Расчётные листки','Переписка с работодателем']},
+    {n:'Не отдают долг',t:'Общий срок давности – три года. После него должник может попросить суд отказать вам.',d:['Договор или расписка','Подтверждение перевода денег','Переписка о долге','Данные должника','Претензия, если вы её отправляли']},
+    {n:'Покупка квартиры',t:'Показать документы юристу лучше до того, как вы отдали задаток.',d:['Выписка из ЕГРН','Договор, по которому квартира досталась продавцу','Проект вашего договора','Справка о зарегистрированных жильцах','Согласие супруга продавца, если нужно']},
+    {n:'Договор для бизнеса',t:'Менять условия проще до подписания: потом понадобится согласие второй стороны.',d:['Проект договора','Реквизиты второй стороны','Переписка об условиях','Приложения и спецификации','Прошлые договоры с этой компанией']}
+  ],cur=0,have=S.map(function(){return {}}),$=function(i){return document.getElementById(i)};
+  function count(){return Object.keys(have[cur]).filter(function(k){return have[cur][k]}).length}
+  function sync(){var c=count();$('cnt').textContent='Собрано '+c+' из '+S[cur].d.length;$('ready').textContent=c?'Передадим юристу, что у вас готово документов: '+c+' из '+S[cur].d.length:''}
+  function show(i){
+    cur=i;$('docs').textContent='';
+    S[i].d.forEach(function(x,k){var li=document.createElement('li'),l=document.createElement('label'),b=document.createElement('input'),s=document.createElement('span');
+      b.type='checkbox';b.checked=!!have[i][k];s.textContent=x;b.addEventListener('change',function(){have[i][k]=b.checked;sync()});l.append(b,s);li.append(l);$('docs').append(li)});
+    $('term').innerHTML='<b>Важно.</b> ';$('term').append(S[i].t);
+    $('pick').querySelectorAll('input')[i].checked=true;$('s').value=i;sync();
+  }
+  S.forEach(function(x,i){
+    var l=document.createElement('label'),r=document.createElement('input'),s=document.createElement('span');
+    r.type='radio';r.name='sit';s.textContent=x.n;r.addEventListener('change',function(){show(i)});l.append(r,s);$('pick').append(l);
+    $('s').add(new Option(x.n,i));
+  });
+  $('s').add(new Option('Другое','x'));
+  $('s').addEventListener('change',function(){if(this.value==='x')$('ready').textContent='';else show(+this.value)});
+  show(0);
+  document.querySelectorAll('#plan li').forEach(function(li){var t=li.textContent;li.innerHTML='<svg viewBox="0 0 40 38" aria-hidden="true"><path d="M5 21c3 3 5 7 8 12C18 20 25 11 37 4" stroke="#1b3a9c" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span></span>';li.lastChild.textContent=t});
+  // ДЕМО: заявка никуда не отправляется
+  $('form').addEventListener('submit',function(e){e.preventDefault();$('msg').textContent='Это демо: заявка не отправлена. На готовом сайте она придёт вам на почту или в мессенджер.'});
+})();
+</script>
+</body>
+</html>
